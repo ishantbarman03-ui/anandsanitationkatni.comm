@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anand Sanitation | Premium Bathware, Tiles & Hardware</title>
+    <meta name="description" content="Luxury sanitaryware, bathware, tiles, and hardware showroom in Katni, Madhya Pradesh. Experience premium quality and imported designs at Anand Sanitation.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">ANAND SANITATION</span>
+        </div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#categories">Collections</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <button id="theme-toggle" class="btn-theme" title="Toggle Light/Dark Mode">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Luxury Bathware &<br>Premium Hardware Experience</h1>
+                <p class="hero-subtitle">Transform your spaces with futuristic designs, elegant textures, and top-tier quality imported directly for you.</p>
+                <div class="hero-cta">
+                    <a href="#categories" class="btn btn-primary btn-3d">Explore Collection</a>
+                    <a href="#contact" class="btn btn-secondary btn-3d">Visit Showroom</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="glass-panel 3d-float">
+                <h2 class="section-title">A Legacy of <span class="gold-text">Luxury</span></h2>
+                <p>Welcome to Anand Sanitation, Katni's premier destination for luxury bathware, designer tiles, and premium hardware. We bring you the world's finest collections, blending futuristic aesthetics with uncompromising quality. Every piece in our showroom is curated to elevate your lifestyle.</p>
+            </div>
+        </section>
+
+        <!-- Product Categories -->
+        <section id="categories" class="categories">
+            <h2 class="section-title text-center">Our <span class="gold-text">Collections</span></h2>
+            <div class="grid-container">
+                <div class="category-card 3d-tilt">
+                    <div class="card-img" style="background-image: url('./assets/sanitaryware.png')"></div>
+                    <div class="card-content">
+                        <h3>Sanitaryware</h3>
+                        <p>Futuristic designs meeting unmatched comfort.</p>
+                    </div>
+                </div>
+                <div class="category-card 3d-tilt">
+                    <div class="card-img" style="background-image: url('./assets/tiles.png')"></div>
+                    <div class="card-content">
+                        <h3>Designer Tiles</h3>
+                        <p>Glossy textures and premium imported marble finishes.</p>
+                    </div>
+                </div>
+                <div class="category-card 3d-tilt">
+                    <div class="card-img" style="background-image: url('./assets/hero_bg.png')"></div>
+                    <div class="card-content">
+                        <h3>Bath Accessories</h3>
+                        <p>Intelligent hardware for modern spaces.</p>
+                    </div>
+                </div>
+                <div class="category-card 3d-tilt">
+                    <div class="card-img" style="background-image: url('./assets/sanitaryware.png')"></div>
+                    <div class="card-content">
+                        <h3>Luxury Faucets</h3>
+                        <p>Golden accents and precision engineering.</p>
+                    </div>
+                </div>
+                <div class="category-card 3d-tilt">
+                    <div class="card-img" style="background-image: url('./assets/hero_bg.png')"></div>
+                    <div class="card-content">
+                        <h3>Hardware Solutions</h3>
+                        <p>Premium fittings for a seamless experience.</p>
+                    </div>
+                </div>
+                <div class="category-card 3d-tilt">
+                    <div class="card-img" style="background-image: url('./assets/tiles.png')"></div>
+                    <div class="card-content">
+                        <h3>Kitchen Fittings</h3>
+                        <p>Modern luxury for your culinary spaces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive 3D Product Showcase -->
+        <section id="showcase" class="showcase">
+            <h2 class="section-title text-center">Featured <span class="gold-text">Masterpieces</span></h2>
+            <div class="showcase-container glass-panel">
+                <div class="showcase-info">
+                    <h3 class="gold-text">Aura Golden Faucet</h3>
+                    <p>Experience the pinnacle of luxury with our flagship touchless golden faucet. Features cinematic lighting integration and precision water flow technology.</p>
+                    <a href="#contact" class="btn btn-primary btn-3d">Inquire Now</a>
+                </div>
+                <div class="showcase-3d-model 3d-tilt">
+                    <!-- Rotating Image mimicking a 3D model -->
+                    <img src="./assets/hero_bg.png" alt="3D Product" style="width: 100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(212, 175, 55, 0.2);">
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Showcase -->
+        <section class="brands">
+            <h2 class="section-title text-center">Premium <span class="gold-text">Brands</span></h2>
+            <div class="brands-grid">
+                <div class="brand-item glass-panel">GROHE</div>
+                <div class="brand-item glass-panel">JAQUAR</div>
+                <div class="brand-item glass-panel">KOHLER</div>
+                <div class="brand-item glass-panel">KAJARIA</div>
+                <div class="brand-item glass-panel">HINDWARE</div>
+            </div>
+        </section>
+
+        <!-- Luxury Gallery -->
+        <section id="gallery" class="gallery">
+            <h2 class="section-title text-center">Showroom <span class="gold-text">Gallery</span></h2>
+            <div class="gallery-grid">
+                <div class="gallery-img 3d-float" style="background-image: url('./assets/hero_bg.png')"></div>
+                <div class="gallery-img 3d-float" style="background-image: url('./assets/sanitaryware.png')"></div>
+                <div class="gallery-img 3d-float" style="background-image: url('./assets/tiles.png')"></div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="features">
+            <div class="feature-container">
+                <div class="feature-item glass-panel premium-box">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 0 10px rgba(212,175,55,0.4));">
+                            <path d="M6 3h12l4 6-10 12L2 9l4-6z"/><path d="M2 9h20"/><path d="M12 21V9"/><path d="M6 3l6 6"/><path d="M18 3l-6 6"/>
+                        </svg>
+                    </div>
+                    <h3 class="gold-text">Premium Quality</h3>
+                    <p>Unmatched durability and flawless finish.</p>
+                </div>
+                <div class="feature-item glass-panel premium-box">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 0 10px rgba(212,175,55,0.4));">
+                            <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="gold-text">Imported Designs</h3>
+                    <p>Global architectural trends brought to Katni.</p>
+                </div>
+                <div class="feature-item glass-panel premium-box">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 0 10px rgba(212,175,55,0.4));">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="gold-text">Trusted Showroom</h3>
+                    <p>Decades of excellence and unwavering trust.</p>
+                </div>
+                <div class="feature-item glass-panel premium-box">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 0 10px rgba(212,175,55,0.4));">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="gold-text">Premium Pricing</h3>
+                    <p>Exclusive deals on high-end luxury products.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <h2 class="section-title text-center">Client <span class="gold-text">Experiences</span></h2>
+            <div class="grid-container">
+                <div class="glass-panel review-card">
+                    <p>"The 3D showroom experience is incredible. The premium quality of their sanitaryware completely transformed our new home."</p>
+                    <h4 class="gold-text mt-2">- Rajeev S.</h4>
+                </div>
+                <div class="glass-panel review-card">
+                    <p>"Anand Sanitation has the best collection of imported tiles in Katni. Their service and delivery are unmatched."</p>
+                    <h4 class="gold-text mt-2">- Priya M.</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title text-center">Visit <span class="gold-text">Showroom</span></h2>
+            <div class="contact-container glass-panel">
+                <div class="contact-info">
+                    <h3>Anand Sanitation</h3>
+                    <p>“Premium Bathware, Tiles & Hardware Solutions”</p>
+                    <p>📍 Diamond School Road, Opp. Nirankari Bhawan, Madhav Nagar, Shanti Nagar, Katni, Madhya Pradesh 483504</p>
+                    <p>📞 +91 94797 58800</p>
+                    <div class="contact-actions">
+                        <a href="tel:+919479758800" class="btn btn-primary btn-3d">Click to Call</a>
+                        <a href="https://wa.me/919479758800" class="btn btn-whatsapp btn-3d">WhatsApp Us</a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <!-- Embedded Google Map -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3632.7481845873995!2d80.402288!3d23.834011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398174f114c00001%3A0x7d6a5c71b12b5e28!2sKatni%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1715000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Anand Sanitation. All rights reserved. Premium Luxury Showroom.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
